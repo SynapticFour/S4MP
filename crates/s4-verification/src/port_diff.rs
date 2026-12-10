@@ -172,6 +172,6 @@ mod tests {
             },
         );
         assert!(!run.passed);
-        assert!(!run.gaps.is_empty());
+        assert_ne!(run.gaps.len(), 0);
     }
 }

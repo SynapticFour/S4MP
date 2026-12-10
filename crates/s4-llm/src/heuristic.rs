@@ -141,7 +141,7 @@ mod tests {
             .unwrap();
         assert_eq!(proposal.lifecycle, ProposalLifecycle::Proposed);
         assert_eq!(proposal.kind, ProposalKind::Explanation);
-        assert!(!proposal.claims.is_empty());
+        assert_ne!(proposal.claims.len(), 0);
         assert!(
             proposal.claims[0]
                 .statement
