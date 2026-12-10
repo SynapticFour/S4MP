@@ -217,7 +217,7 @@ mod tests {
             d.add(RequirementKind::Functional, "additional coverage");
             d.suggest_traces_by_name(&[(EntityId::new("g", 1), "add".into())])
         };
-        assert!(additional.is_empty(), "{additional:?}");
+        assert_eq!(additional.len(), 0, "{additional:?}");
         assert_eq!(extra.len(), 1);
     }
 }
