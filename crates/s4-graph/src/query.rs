@@ -199,7 +199,7 @@ mod tests {
             vec![],
         );
         let diff = GraphDiff::from_views(&left, &right);
-        assert!(diff.only_left.is_empty());
+        assert_eq!(diff.only_left.len(), 0);
         assert_eq!(diff.only_right.len(), 1);
         assert_eq!(diff.shared.len(), 1);
     }
