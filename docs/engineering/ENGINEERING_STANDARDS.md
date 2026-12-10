@@ -605,7 +605,7 @@ Workspace lint: **`unsafe_code = forbid`** on all contract crates.
 
 **Rust 1.75** — declared in `[workspace.package] rust-version`.
 
-[`rust-toolchain.toml`](../../rust-toolchain.toml) pins **stable** with `rustfmt` and `clippy`.
+[`rust-toolchain.toml`](../../rust-toolchain.toml) pins **1.100** with `rustfmt` and `clippy`. That is the current stable line, the same compiler Ferrum uses.
 
 ### 17.2 Rules
 
@@ -615,7 +615,7 @@ Workspace lint: **`unsafe_code = forbid`** on all contract crates.
 | New language features | Must work on MSRV |
 | `edition` bump | RFC + coordinated workspace change |
 
-CI runs `cargo +1.75 check --workspace` when MSRV lags stable (MSRV job).
+The MSRV job runs `cargo +1.75 check --workspace`. The other jobs use the 1.100 toolchain.
 
 ---
 
